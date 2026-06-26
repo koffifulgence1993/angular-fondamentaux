@@ -1,0 +1,17 @@
+<h1>Ajout d'un jeu video</h1>
+
+<form #videoGameForm="ngForm" ngSubmit="save()">
+  <label>Titre
+  <input name="titre" required type="text" placeholder="name" [(ngModel)]="videoGame.label" />
+  </label>
+
+  <label>Année De sortie
+  <input name="annee" required type="number" placeholder="year" [(ngModel)]="videoGame.year" />
+  </label>
+
+  <label>Genre
+    <input name="genre" type="text" required placeholder="genre" [(ngModel)]="videoGame.genre" />
+  </label>
+
+  <button type="submit">Enregistrer</button>
+</form>

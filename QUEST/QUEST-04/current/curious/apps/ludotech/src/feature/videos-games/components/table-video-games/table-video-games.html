@@ -1,0 +1,14 @@
+    
+    <h2>{{title()}}</h2>
+    
+    <table>
+  <tbody>
+   @for (item of items(); track item.label) {
+     <tr>
+      <td> {{item.label}}</td>
+      <td> {{item.year}}</td>
+
+    </tr>
+   }
+  </tbody>
+</table>

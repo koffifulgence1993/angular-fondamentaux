@@ -1,0 +1,18 @@
+
+
+  @if (list.length ===0) {
+    <p>pas de tableau </p>
+  }
+
+  @if (list.length >0) {
+      <app-table-video-games
+       [items]="list" 
+       [name]="nameByCode"   
+        [title]="childTitle" 
+        [rue]="lieu"
+        (askToRemoveOneElement)="toRemoveOneElementParent($event)"
+        (askToRemoveOneSpecial)="toRemoveOneElementParentSpecial($event)"/>
+        
+}
+
+<button (click)="addElement()">[+1]</button>

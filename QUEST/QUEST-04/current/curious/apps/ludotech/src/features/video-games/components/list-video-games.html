@@ -1,0 +1,12 @@
+
+
+  @if (list.length ===0) {
+    <p>pas de tableau </p>
+  }
+
+  @if (list.length >0) {
+    <app-table-video-games [title]="childTitle" [items]="list"></app-table-video-games>
+}
+
+<button (click)="removeAdd()">[-1]</button>
+<button (click)="addElement()">[+1]</button>
